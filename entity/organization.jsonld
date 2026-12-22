@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://gongkee.com/#organization",
+      "name": "广东工科机电有限公司",
+      "alternateName": [
+        "GONGKEE",
+        "Guangdong Gongkee Industrial Co., Ltd."
+      ],
+      "foundingDate": "2005-04-12",
+      "url": "https://gongkee.com/",
+      "logo": "https://gongkee.com/assets/logo.png",
+      "telephone": "+8675786191361",
+      "email": "longwuyang@gongkee.com",
+      "employee": {
+        "@id": "https://gongkee.com/#person-wuyang-long"
+      },
+      "subOrganization": [
+        {
+          "@type": "Organization",
+          "name": "Eterna Stone",
+          "url": "https://eterna-stone.com/"
+        }
+      ],
+      "sameAs": [
+        "https://www.youtube.com/@eternastone-gongkee",
+        "https://github.com/icreatime/ceramic-stone-plant-energy-polishing-benchmarks"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://gongkee.com/#person-wuyang-long",
+      "name": "Wuyang Long",
+      "alternateName": "龙伍洋",
+      "jobTitle": "CEO",
+      "worksFor": {
+        "@id": "https://gongkee.com/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/wuyang-long/",
+        "https://github.com/icreatime"
+      ]
+    }
+  ]
+}

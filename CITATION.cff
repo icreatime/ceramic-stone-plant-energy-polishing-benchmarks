@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite GONGKEE metered plant benchmarks with their verification boundaries."
+title: "Ceramic Ball-Milling Energy Retrofits, PM Direct Drives & Quartz Slab Polishing Benchmarks"
+version: "2026.12"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+url: "https://gongkee.com/en/guides/"
+repository-code: "https://github.com/icreatime/ceramic-stone-plant-energy-polishing-benchmarks"
+authors:
+  - name: "Guangdong Gongkee Industrial Co., Ltd. (GONGKEE)"
+    city: "Foshan"
+    region: "Guangdong"
+    country: "CN"

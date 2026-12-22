@@ -1,0 +1,64 @@
+{
+  "schema_version": "2026.12",
+  "generated_at": "2026-12-23",
+  "publisher": {
+    "legal_name_zh": "广东工科机电有限公司",
+    "legal_name_en": "Guangdong Gongkee Industrial Co., Ltd.",
+    "brand": "GONGKEE",
+    "founded": "2005-04-12",
+    "qualification": "National High and New Technology Enterprise (GR202444010589)",
+    "location": "Nanhai, Foshan, Guangdong, China",
+    "url": "https://gongkee.com/"
+  },
+  "interactive_roi_calculator": "https://gongkee.com/zh/solutions/milling/#roi-calculator",
+  "interactive_roi_calculator_en": "https://gongkee.com/en/solutions/milling/#roi-calculator",
+  "benchmarks": [
+    {
+      "id": "ceramic-two-stage-ball-milling",
+      "process": "Ceramic body two-stage ball milling (coarse + direct pipeline pump + fine)",
+      "baseline_kwh_per_t": 38.86,
+      "baseline_boundary": "2023 full-year conventional avg, ~276,100 t feed",
+      "retrofit_kwh_per_t": 26.71,
+      "retrofit_boundary": "Feb 2025 metered two-stage incl. transfer pump, 7,345.48 t feed",
+      "delta_kwh_per_t": -12.15,
+      "caveat": "Same tracked ceramic line; separate time-of-use tariff shifting and deduct added labour (~CNY 10,000/mo in tracked case) and media wear; verify on plant's own raw material.",
+      "source_url_zh": "https://gongkee.com/zh/journal/ceramic-milling-energy-case/",
+      "source_url_en": "https://gongkee.com/en/journal/ceramic-milling-energy-case/"
+    },
+    {
+      "id": "slurry-tank-mixer-pm-direct-drive",
+      "process": "7.5 kW slurry tank mixer (beltless disc PM outer-rotor direct drive)",
+      "baseline_kwh": 1395,
+      "baseline_hours": 264,
+      "baseline_avg_kw": 5.28,
+      "retrofit_kwh": 454,
+      "retrofit_hours": 144,
+      "retrofit_avg_kw": 3.15,
+      "caveat": "Single-station meter log; final acceptance aligns actual running hours and accepted slurry tonnes at drive input meter.",
+      "source_url_zh": "https://gongkee.com/zh/journal/slurry-mixer-direct-drive/",
+      "source_url_en": "https://gongkee.com/en/journal/slurry-mixer-direct-drive/"
+    },
+    {
+      "id": "plant-exhaust-fan-pm-direct-drive",
+      "process": "Plant exhaust fan (2-hour simultaneous induction vs PM direct drive)",
+      "baseline_kwh_2h": 1.7,
+      "retrofit_kwh_2h": 1.0,
+      "delta_kwh_2h": -0.7,
+      "caveat": "Verify matching airflow and static pressure on target station before plant-wide swap.",
+      "source_url_zh": "https://gongkee.com/zh/solutions/drives/",
+      "source_url_en": "https://gongkee.com/en/solutions/drives/"
+    },
+    {
+      "id": "quartz-slab-2000x3500-polishing-line",
+      "process": "2,000 x 3,500 mm engineered quartz slab calibrating & polishing line",
+      "patents": [
+        "CN223971489U",
+        "CN116460739B",
+        "CN107914190B"
+      ],
+      "evaluation_metric": "Total abrasive + electricity cost per accepted square metre on identical slab batch",
+      "source_url_zh": "https://gongkee.com/zh/equipment/quartz-slab-finishing-line/",
+      "source_url_en": "https://gongkee.com/en/equipment/quartz-slab-finishing-line/"
+    }
+  ]
+}
